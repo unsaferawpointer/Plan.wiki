@@ -66,3 +66,5 @@
 
 - Common cases
     - Create new document
+    - Open exist document
+    - Open Recent Document
