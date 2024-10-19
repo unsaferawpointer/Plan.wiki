@@ -63,3 +63,6 @@
 ```
 
 ## Testing
+
+- Common cases
+    - Create new document
