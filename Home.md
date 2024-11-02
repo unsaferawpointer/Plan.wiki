@@ -68,3 +68,11 @@
     - Create new document
     - Open exist document
     - Open Recent Document
+
+- Drag & Drop
+    - Drag items from one document to another
+    - Drag plain text from another application
+
+- Pasteboard
+    - Paste plain text
+    - Paste items
